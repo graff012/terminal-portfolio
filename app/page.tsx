@@ -39,7 +39,7 @@ export default function HomePage() {
 
               <div className="text-muted-foreground mb-4 md:mb-6 text-sm md:text-base">
                 <TypingText
-                  text="A passionate software developer with expertise in full-stack development"
+                  text="Experienced in full-stack development and ERP systems"
                   speed={30}
                 />
               </div>
