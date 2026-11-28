@@ -37,11 +37,16 @@ export default function HomePage() {
                 <TypingText text="Welcome to my Portfolio" speed={80} />
               </div>
 
-              <div className="text-muted-foreground mb-4 md:mb-6 text-sm md:text-base">
-                <TypingText
-                  text="Experienced in full-stack development and ERP systems"
-                  speed={30}
-                />
+              <div className="inline-flex items-baseline gap-2 mb-4 md:mb-6 px-3 py-1.5 border border-primary/25 bg-primary/5 rounded-sm font-mono text-sm md:text-base">
+                <span className="text-secondary select-none" aria-hidden="true">
+                  $
+                </span>
+                <span className="text-primary">
+                  <TypingText
+                    text="Experienced in full-stack development and ERP systems"
+                    speed={30}
+                  />
+                </span>
               </div>
 
               <div className="flex flex-col sm:flex-row justify-center gap-4 md:gap-6 mb-6 md:mb-8">
